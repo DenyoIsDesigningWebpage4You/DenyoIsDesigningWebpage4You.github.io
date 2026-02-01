@@ -1,0 +1,53 @@
+<!DOCTYPE html> 
+<html lang="en">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favourite Cars</title>
+</head>
+<body> 
+    <header>
+        <h1>My Favourite Cars</h1>
+    </header>
+
+    <main>
+        <article>
+            <h2>List of Cars</h2>
+            <p>These are the top three Cars I love</p>
+            
+            <ul>
+                <li><strong>Nissan GT-R (R35)</strong>:Is an iconic Japanese sports car/grand tourer produced from 2007-2025.</li>
+                <li><strong>Nissan 350Z</strong>:(Known as the fairlady Z33 in japan) Is a two-seater sports car produced between 2002-2009.</li>
+                <li><strong>Toyota Chaser</strong>:A highly sought-after,rear-wheel-drive Japanese performance sedan produced from 1977-2001.</li>
+            </ul>
+        </article>
+
+        <section>
+            <h2>Image of the food!</h2>
+            <p>Here are images of the cars above:</p>
+
+            <img src="https://paultan.org/image/2024/03/2025-Nissan-GT-R-Japan-launch-1.jpg" width="10%" height="10%" alt="An image of Nissan GT-R" >
+            <br/>
+            <img src="https://bringatrailer.com/wp-content/uploads/2024/03/2006_nissan_350z-coupe_p1006005-67173.jpg" width="10%" height="10%" alt="An image of Nissan 350Z">
+            <br/>
+            <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQLvGW4jTXmGC_qYoDGrJsNiqb-CudZefHMnpPM858bobM2eudY" width="10%" height="10%" alt="An image of Toyota Chaser">
+        </section>
+
+        <section>
+            <h2>Learn more here!</h2>
+            <p>
+                To see more information about the Cars above, visit the sites below!
+                <a href="https://en.wikipedia.org/wiki/Nissan_GT-R" target="_blank">Nissan GT-R</a>. 
+                <a href="https://en.wikipedia.org/wiki/Nissan_350Z" target="_blank">Nissan 350Z</a>.
+                <a href="https://en.wikipedia.org/wiki/Toyota_Chaser" target="_blank">Toyota Chaser</a>.
+                
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Danial Yazid</p>
+    </footer>
+
+</body>
+</html>
